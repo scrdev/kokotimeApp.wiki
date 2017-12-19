@@ -1,6 +1,4 @@
-## My menu
+## Introduction
 * [Welcome][welcome]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
 
-[welcome]: https://github.com/myproject/wiki/Welcome
+[welcome]: https://github.com/scrdev/kokotimeApp/wiki/Welcome

@@ -11,6 +11,7 @@
   * [Channels][channels]
   * [Downloads][downloads]
   * [Subtitles][subs]
+  * [Subtitles Syncing][subsync]
   * [VideoPlayer][player]
 
 
@@ -26,5 +27,6 @@
 [addons]: #addons
 [channels]: #channels
 [subs]: #subtitles
+[subsync]: #subtitles-syncing
 [player]: #videoplayer
 [downloads]: #downloads

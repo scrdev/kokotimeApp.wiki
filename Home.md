@@ -79,6 +79,7 @@ Here is what **NOT** to do :
 
 If you follow these conventions Kokotime will be able to index and organize your content successfully and fast.
 
+***
 
 ## Filemanager
 
@@ -86,9 +87,13 @@ Kokotime has a built in filemanager that will let you browse your local storage,
 For example lets say you want to cast a local video you took with your device, you can do that with the filemanager.
 However, it is important to note that **Only file extensions supported by Kokotime will be visible in the file manager** , but we are adding support for new extensions and soon you will be able to browse all types of media through Kokotime.
 
+***
+
 ## Chromecast
 
 Built-in Chromecast support is available for premium users on Kokotime (even though this might change in the future by adding ads to the chromecast remote and making it free ). The built in chromecast support has a simple and elegant design, it also supports playlists so when playing season based content the season playlist will automatically be loaded to the bottom drawer of the chromecast remote, this will allow you easy access to the season content but will also let the remote automatically play the next episode without the need of any interaction. Subtitles are also supported so you can load your local subtitles or let Kokotime try and fetch them automatically using the built in subtitle provider.
+
+***
 
 ## Universal Cast
 
@@ -104,6 +109,8 @@ When you open up the Universal Cast webclient you will have to enter the local i
 When casting, you will not need to interact with your browser anymore, you will have full playback control from the Kokotime remote. 
 Universal Cast also supports subtitles, you can load your own subtitles or activate automatic ones.
 
+***
+
 ## Addons
 
 Kokotime supports 3rd party add-ons, since Kokotime does not officially contain any content what so ever it is up to the user to load his own content into Kokotime, add-ons provide users a way to do so. 
@@ -112,4 +119,63 @@ Once an add-on repository is setup in the apps settings you can download and ins
 
 An official add-on repository is available and developers can upload their add-ons on that repository using the developers platform on the official Kokotime website. The url of the official repository is also available on our website at http://kokotime.tv/addons/store/ (This is not the repository url but the website on which the official url will be found at all times).
 
-More info on add-on usage and development can be found on the add-on section of the Kokotime website, a tutorial is available there for users & developers to help everyone get started.
+More info on add-on usage and development can be found on the add-on section of the Kokotime website, a tutorial is available there for users & developers to help everyone get started. 
+
+***
+
+## Channels
+
+A "My Channels" section is available on the main menu of Kokotime, the channels section is where users can import, save their m3u playlists. The channels section is designed specifically for live m3u playlists but will still work for other types.
+
+There are several ways you can use M3u playlists on Kokotime : 
+
+* Importing an M3u file.
+* Linking an M3u url.
+* Directly opening an M3u playlist from your browser or elsewhere using the Kokotime M3u Parser.
+
+Each of these methods have their pros and cons, but in the end it all goes down to your needs and how you are managing your m3u playlists. We will briefly go through how each of these methods work.
+
+### M3u file importing
+
+Importing an M3u file is quite straight forward, lets say you have an M3u playlist somewhere on your storage, you open up "My Channels" in Kokotime and click "Add m3u file" in the options menu. This will not copy the content of the m3u file but create a link to it and display the playlist in the playlist menu on Kokotime. After that, you can open the playlist and your content will be displayed and you can play it with the built in media player. 
+
+It is important to note that you cannot delete the file after importing it, or move it from it's initial location, however you can overwrite it and the changes will appear in Kokotime since the content is reloaded each time you open the playlist inside the app.
+
+### M3u url linking
+
+Linking an M3u url in Kokotime is an easy way to get content from a hosted M3u playlist, this also allows you to get updated content without having to manually download it each time. Kokotime will automatically load the new content from the M3u url provided each time you open the playlist in the "My Channels" section. If the url of your playlist changes you can modify it in-app by long clicking the playlist, you will then be able to modify the name and url of your playlist.
+
+### Direct parsing
+
+Direct M3u parsing is a way of reading and playing an M3u file without having to add it to your channels, you can do this by clicking an M3u url in your internet browser or by opening an m3u file from a 3rd party file explorer, this allows you to stream the playlist on the go without having to manually add it to your channel playlists.
+
+***
+
+## Downloads
+
+The downloads section is where you will find all the content saved for offline usage, this can be content downloaded from add-ons, remote servers or other. For example lets say you are using an add-on to access your remote movie storage, with the add-on you can stream your owned movies with an internet connection but without internet you don't have access to them. By clicking the download option when using an add-on you will be able to download your content by keeping it organized. 
+
+Note : It is important to make sure you have the right to download the content you are accessing, make sure it is yours or that your provider gives you the right to download that content.
+
+***
+
+## Subtitles
+
+Automatic subtitles are available on Kokotime, this means that Kokotime will try and fetch subtitles for the content you are playing.
+
+To use automated subtitles you first need to activate them in the main menu on the Subtitles section, just turn the "Auto Subtitles" switch on and you're good to go. If you want to load the subtitles in a different language you can choose another language from the subtitles list. On the subtitles section you can also customize your subtitles styling, like background, color, border etc... but this will only be applied on the built-in videoplayer not on casting.
+
+Also it is important to note that you do not need to activate the automated subtitles to load your own subtitles, this can be done directly from the video player.
+
+***
+## Subtitles Syncing
+
+Subtitles syncing is a new feature added to Kokotime's built-in video player and will soon be supported on Chromecast and Universal Cast remote. 
+This feature will allow users to sync the loaded subtitles to the playing content. This is done in a very simple process and only takes a few seconds, it is done directly during video playback and is very user friendly procedure.
+
+To open the subtitle syncing window on he video player, click the "CC" button on the top and click "Subtitles Sync", a window will then open, you will then have to set 2 values o start the syncing process : 
+
+* The estimates lag duration in seconds
+* The lag direction (early or late)
+
+After setting these 2 values the subtitles will sync automatically, you can still modify them later until the timing is to your liking.

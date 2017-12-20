@@ -1,9 +1,9 @@
-[Introduction][home]
-* [What is Kokotime][welcome]
-* [Why should I use it][why]
-[Installation][installation]
-[Usage][usage]
-* [Media Organizer][mo]
+* **[Introduction][home]**
+  * [What is Kokotime][welcome]
+  * [Why should I use it][why]
+* **[Installation][installation]**
+* **[Usage][usage]**
+  * [Media Organizer][mo]
 
 
 [home]: https://github.com/scrdev/kokotimeApp/wiki/Home

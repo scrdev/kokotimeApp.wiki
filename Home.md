@@ -19,6 +19,8 @@ Kokotime can do a lot, but to get a general idea, here are a few features :
 * Continue watching where you left off
 * Automatic subtitles loading with custom subtitle styling
 
+***
+
 # Installation
 
 Installing Kokotime is a pretty straight forward process but it is important to note that your Android device needs to
@@ -26,6 +28,8 @@ be running **Android 4.1 or later**.
 
 Kokotime is available for download through any of the app stores noted on our website at http://kokotime.tv .
 If you are downloading Kokotime from an external app store make sure you have unknown services activated in your android device's security setting or else you wont be able to install.
+
+***
 
 # Usage
 

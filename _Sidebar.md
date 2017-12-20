@@ -1,4 +1,4 @@
-## [Introduction][intro]
+### [Introduction][intro]
 * [What is Kokotime][welcome]
 * [Why should I use it][why]
 

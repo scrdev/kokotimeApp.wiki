@@ -1,4 +1,4 @@
-<img src="http://kokotime.tv/img/logo/logo-alpha.png" width="10%">
+#Introducing Kokotime
 
 ## What is Kokotime ?
 Kokotime is the new media-center app currently in development but released for use. 

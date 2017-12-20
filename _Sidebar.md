@@ -4,6 +4,14 @@
 * **[Installation][installation]**
 * **[Usage][usage]**
   * [Media Organizer][mo]
+  * [Filemanager]
+  * [Chromecast]
+  * [Universal Cast]
+  * [Add-ons or plug-ins]
+  * [My Channels]
+  * [Universal Cast]
+  * [Subtitles]
+  * [VideoPlayer]
 
 
 [home]: https://github.com/scrdev/kokotimeApp/wiki/Home

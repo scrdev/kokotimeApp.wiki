@@ -78,3 +78,38 @@ Here is what **NOT** to do :
 * `/sdcard/media/shows/My_Little_Margie/S1_E1.mp4`
 
 If you follow these conventions Kokotime will be able to index and organize your content successfully and fast.
+
+
+## Filemanager
+
+Kokotime has a built in filemanager that will let you browse your local storage, copy, move and delete files so you can fully manage your storage from inside the app. You can also use the filemanager to play your local files using the built in features. 
+For example lets say you want to cast a local video you took with your device, you can do that with the filemanager.
+However, it is important to note that **Only file extensions supported by Kokotime will be visible in the file manager** , but we are adding support for new extensions and soon you will be able to browse all types of media through Kokotime.
+
+## Chromecast
+
+Built-in Chromecast support is available for premium users on Kokotime (even though this might change in the future by adding ads to the chromecast remote and making it free ). The built in chromecast support has a simple and elegant design, it also supports playlists so when playing season based content the season playlist will automatically be loaded to the bottom drawer of the chromecast remote, this will allow you easy access to the season content but will also let the remote automatically play the next episode without the need of any interaction. Subtitles are also supported so you can load your local subtitles or let Kokotime try and fetch them automatically using the built in subtitle provider.
+
+## Universal Cast
+
+Universal Cast is a unique feature you will only find at Kokotime, unlike Chromecast, Universal Cast does not require you to have any extra hardware to cast your content to another device. You can use universal cast to cast your videos to any of the following devices : 
+
+* PC desktop or mac
+* Another Android device
+* Smart TV
+* Playstation, Xbox (If websockets are supported)
+
+Universal Cast uses a very basic concept, all you need for it to work is a browser that supports websockets, this browser can be running on any device but has to be on the same local connection as you !
+When you open up the Universal Cast webclient you will have to enter the local ip address of the casting device, this address will be displayed on your Kokotime controller when you select the "Cast to any device" option when playing a video. The controller will wait for a client to connect, enter the displayed ip address in your targets browser and hit enter, once the client connects you will see the devices name in your browser and casting will automatically start. 
+When casting, you will not need to interact with your browser anymore, you will have full playback control from the Kokotime remote. 
+Universal Cast also supports subtitles, you can load your own subtitles or activate automatic ones.
+
+## Addons
+
+Kokotime supports 3rd party add-ons, since Kokotime does not officially contain any content what so ever it is up to the user to load his own content into Kokotime, add-ons provide users a way to do so. 
+Add-ons can be downloaded and installed from anywhere on the internet but the most convenient way is hrough the in-app add-on store. The in-app add-on store can be linked to any add-on repository that is designed to serve add-on information to Kokotime. 
+Once an add-on repository is setup in the apps settings you can download and install add-ons from the built-in add-on store, Kokotime will also automatically update your add-ons once new versions are available on your linked add-on repository.
+
+An official add-on repository is available and developers can upload their add-ons on that repository using the developers platform on the official Kokotime website. The url of the official repository is also available on our website at http://kokotime.tv/addons/store/ (This is not the repository url but the website on which the official url will be found at all times).
+
+More info on add-on usage and development can be found on the add-on section of the Kokotime website, a tutorial is available there for users & developers to help everyone get started.

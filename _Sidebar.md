@@ -1,8 +1,8 @@
-### [Introduction][home]
+[Introduction][home]
 * [What is Kokotime][welcome]
 * [Why should I use it][why]
-### [Installation][installation]
-### [Usage][usage]
+[Installation][installation]
+[Usage][usage]
 * [Media Organizer][mo]
 
 

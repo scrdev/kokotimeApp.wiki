@@ -1,6 +1,6 @@
 ### [Introduction][intro]
-   [What is Kokotime][welcome]
-   [Why should I use it][why]
+[What is Kokotime][welcome]
+[Why should I use it][why]
 
 [intro]: https://github.com/scrdev/kokotimeApp/wiki/Welcome
 [welcome]: https://github.com/scrdev/kokotimeApp/wiki/Welcome#what-is-kokotime-

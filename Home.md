@@ -179,3 +179,20 @@ To open the subtitle syncing window on he video player, click the "CC" button on
 * The lag direction (early or late)
 
 After setting these 2 values the subtitles will sync automatically, you can still modify them later until the timing is to your liking.
+
+***
+
+## VideoPlayer
+
+As you might have guessed Kokotime has a built-in videoplayer, this videoplayer is based on Google's open source ExoPlayer. 
+The built in videplayer comes with a lot of features : 
+
+* Gesture controls
+* Subtitles support
+* Bottom playlist drawer
+* Optimized live streaming 
+* Optimized network streaming
+* Rotation lock 
+* Subtitles syncing
+
+The videoplayer has a unique design and can be used as your default videoplayer for your device,

@@ -149,6 +149,15 @@ Linking an M3u url in Kokotime is an easy way to get content from a hosted M3u p
 
 Direct M3u parsing is a way of reading and playing an M3u file without having to add it to your channels, you can do this by clicking an M3u url in your internet browser or by opening an m3u file from a 3rd party file explorer, this allows you to stream the playlist on the go without having to manually add it to your channel playlists.
 
+### Extra M3u metadata
+
+You can add extra info to each stream in your M3u playlist, Kokotime will read and parse this metadata to use it for displaying your playlist, here is what you can add to an `#EXTINF` line.
+
+**Adding a logo** : `tvg-logo="my_channel_logo.png"`
+**Adding a group** : `group-title="A random group"`
+
+This is the data Kokotime will attempt to extract from each stream in your M3u playlist. If you wish to display more data contact us and we will add it on the next update.
+
 ***
 
 ## Downloads
@@ -185,7 +194,7 @@ After setting these 2 values the subtitles will sync automatically, you can stil
 ## VideoPlayer
 
 As you might have guessed Kokotime has a built-in videoplayer, this videoplayer is based on Google's open source ExoPlayer. 
-The built in videplayer comes with a lot of features : 
+The built in videoplayer comes with a lot of features : 
 
 * Gesture controls
 * Subtitles support
@@ -194,5 +203,6 @@ The built in videplayer comes with a lot of features :
 * Optimized network streaming
 * Rotation lock 
 * Subtitles syncing
+* Auto play next episode (For season based content)
 
 The videoplayer has a unique design and can be used as your default videoplayer for your device,

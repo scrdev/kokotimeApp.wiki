@@ -13,11 +13,13 @@
   * [Subtitles][subs]
   * [Subtitles Syncing][subsync]
   * [VideoPlayer][player]
+* **[FAQ][faq]**
 
 
 [home]: https://github.com/scrdev/kokotimeApp/wiki/Home
 [welcome]: #what-is-kokotime-
 [why]: #why-should-i-use-it-
+[know]: #Th
 [installation]: #installation
 [usage]: #usage
 [mo]: #media-organizer
@@ -30,3 +32,4 @@
 [subsync]: #subtitles-syncing
 [player]: #videoplayer
 [downloads]: #downloads
+[faq]: #faq

@@ -206,3 +206,33 @@ The built in videoplayer comes with a lot of features :
 * Auto play next episode (For season based content)
 
 The videoplayer has a unique design and can be used as your default videoplayer for your device,
+
+***
+
+## FAQ
+
+If you are having any issues with Kokotime and in need in direct assistance feel free to refer to our FAQ where we add  all the most frequently asked questions received from our users.
+
+[I installed the app but there is no content on there how do I watch movies or shows ?](#i-installed-the-app-but-there-is-no-content-on-there-how-do-i-watch-movies-or-shows-)
+
+[I can't find any addons when I open the inApp addon store.](#i-can't-find-any-addons-when-i-open-the-inapp-addon-store)
+
+[I can't reset my accounts password](#i-can't-reset-my-accounts-password)
+
+[An addon is not working or not generating any content](#an-addon-is-not-working-or-not-generating-any-content)
+
+[I have a premium subscription but I still get ads and no premium features on one of my devices](#i-have-a-premium-account-but-i-still-get-ads-and-no-premium-features-on-one-of-my-devices)
+
+[My m3u channel playlist is not being parsed correctly](#my-m3u-channel-playlist-is-not-being-parsed-correctly)
+
+### I installed the app but there is no content on there how do I watch movies or shows ?
+
+Kokotime does not contain any content what so ever. This means that you should provide your own content from a local or remote storage location, DVD, Blu-Ray or any other media carrier that you own. Additionally Kokotime allows you to install third-party plugins that may provide access to content that is freely available on the official content provider website. For more info on how to install or use plugins refer to the plugins section of the wiki.
+
+### I can't find any addons when I open the inApp addon store
+
+The in-app add-on store needs to be linked to an add-on repository, linking the store to an add-on repository will allow Kokotime to fetch a list of the available add-ons and allow you to download and install them, this will also activate automatic add-on updates so your add-ons will update automatically when a new version is available on the linked repository.
+The url of the official Kokotime add-on repository can be found on the [add-on store section](http://kokotime.tv/addons/store/) of the Kokotime website. This url might change so if you ever receive any errors make sure that the add-on url in the apps settings matches the one on our website if you want to use the official add-on repository.
+You can also use external add-on repositories by changing the add-on store url in the apps settings.
+
+It is also important to note that add-ons found on the official add-on repository are not monitored or affiliated in any way with Kokotime but are developed maintained and hosted by the community through our developers platform availabe on the Kokotime website.

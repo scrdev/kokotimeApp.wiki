@@ -215,7 +215,7 @@ If you are having any issues with Kokotime and in need in direct assistance feel
 
 [I installed the app but there is no content on there how do I watch movies or shows ?](#i-installed-the-app-but-there-is-no-content-on-there-how-do-i-watch-movies-or-shows-)
 
-[I can't find any addons when I open the inApp addon store.](#i-can't-find-any-addons-when-i-open-the-inapp-addon-store)
+[I can't find any addons when I open the inApp addon store.](#i-can-'-t-find-any-addons-when-i-open-the-inapp-addon-store)
 
 [I can't reset my accounts password](#i-can't-reset-my-accounts-password)
 

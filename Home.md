@@ -215,9 +215,9 @@ If you are having any issues with Kokotime and in need in direct assistance feel
 
 [I installed the app but there is no content on there how do I watch movies or shows ?](#i-installed-the-app-but-there-is-no-content-on-there-how-do-i-watch-movies-or-shows-)
 
-[I can't find any addons when I open the inApp addon store.](#i-can-'-t-find-any-addons-when-i-open-the-inapp-addon-store)
+[I can't find any addons when I open the inApp addon store.](#i-cant-find-any-addons-when-i-open-the-inapp-addon-store)
 
-[I can't reset my accounts password](#i-can't-reset-my-accounts-password)
+[I can't reset my accounts password](#i-cant-reset-my-accounts-password)
 
 [An addon is not working or not generating any content](#an-addon-is-not-working-or-not-generating-any-content)
 
@@ -235,4 +235,22 @@ The in-app add-on store needs to be linked to an add-on repository, linking the 
 The url of the official Kokotime add-on repository can be found on the [add-on store section](http://kokotime.tv/addons/store/) of the Kokotime website. This url might change so if you ever receive any errors make sure that the add-on url in the apps settings matches the one on our website if you want to use the official add-on repository.
 You can also use external add-on repositories by changing the add-on store url in the apps settings.
 
-It is also important to note that add-ons found on the official add-on repository are not monitored or affiliated in any way with Kokotime but are developed maintained and hosted by the community through our developers platform availabe on the Kokotime website.
+It is also important to note that add-ons found on the official add-on repository are not monitored or affiliated in any way with Kokotime but are developed maintained and hosted by the community through our developers platform available on the Kokotime website.
+
+
+### I can't reset my accounts password
+
+When you don't remember your accounts password or don't have access to your account anymore you can request a password change by following the in-app password change procedure. On the log-in page click the "Forgot password" button and enter your accounts email. You will receive a password change code by email (In the meantime leave the app on the same page) this password change code ***IS NOT YOUR NEW PASSWORD*** but is a code that will allow you to reset your password. Enter that code in the app and you will then receive your new account credentials by email.
+
+### An addon is not working or not generating any content
+
+It can sometime happen that you launch an add-on and then realize that the add-on is generating blank pages. Blank pages means that either the add-on is behaving incorrectly due to the developer making some errors while coding the add-on or that the content provider used by the add-on is not available in your country. To know if the content provider is available in your country you can check their website if it is provided in the add-ons description. If their website is working correctly you can contact the developer of the add-on in the add-on store page in the installed section (Contacting the add-on dev will be added soon and might not yet be available).
+
+
+### I have a premium subscription but I still get ads and no premium features on one of my devices
+
+If you purchased a premium subscription and are having issues with the premium features there could be two reasons, either your premium subscription has expired and in that case you can extend it in the account section or you have reached the device limit. The device limit is reached when you are logged in in more than 5 devices at once, if you reach your device limit it will be displayed in the account info page. You can remove a device by simply logging out or by contacting us to log-out all your devices. If nothing solves this issue you can contact us for assistance.
+
+### My m3u channel playlist is not being parsed correctly
+
+M3u playlist need to be correctly formatted to be able to be parsed by Kokotime. also line escaping needs to be respected and the correct metadata names need to be used as indicated in the [Channels](#channels) section. Also if you are importing an m3u playlist from a url that playlist will become unavailable if the url becomes unavailable since using an m3u url will keep the playlist updated each time you open it inside the app.
